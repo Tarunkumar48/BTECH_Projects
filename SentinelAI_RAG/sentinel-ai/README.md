@@ -155,5 +155,3 @@ flowchart TD
     class ENGINE,CHUNKER,EMBEDDINGS,RETRIEVER,RERANKER,GEMINI,CHROMA rag
     class SQLITE,MODELS,SEED,CONFIG storage
 ```
-
-### Interactive
